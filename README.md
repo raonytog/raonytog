@@ -1,12 +1,12 @@
 ```java
-class Ray {
+class Raony {
     private String name;
     private String mainLanguage;
     private String secondLanguage;
     private int age;
 
-    public Ray() {
-        this.name = "Ray";
+    public Raony() {
+        this.name = "Raony";
         this.mainLanguage = "pt-BR";
         this.secondLanguage = "en-US";
         this.age = 22;
@@ -30,7 +30,7 @@ class Ray {
 
 public class Main {
     public static void main(String[] args) {
-        Ray myself = new Ray();
+        Raony myself = new Raony();
         myself.HeyThere();
         myself.GoodBye();
     }

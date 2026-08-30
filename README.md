@@ -2,6 +2,10 @@ Atualmente atuando como Desenvolvedor FullStack e Líder no LabES (UFES), desenv
 
 ---
 
-<br><img src="https://skillicons.dev/icons?i=c,cpp,swift,java,spring,mysql,postgres,docker,nodejs,react,ts,js,py,git,linux,bash,nginx,ubuntu,ps,ai&perline=8&theme=dark" alt="Tech Stack" /><br>
+<div align="center">
+  <br>
+  <img src="https://skillicons.dev/icons?i=c,cpp,swift,java,spring,mysql,postgres,docker,nodejs,react,ts,js,py,git,linux,bash,nginx,ubuntu,ps,ai&perline=8&theme=dark" alt="Tech Stack" />
+  <br>
+</div>
 
 ---

@@ -1,8 +1,8 @@
 # Raony
 
-Estudante de Ciência da Computação na **UFES** (Vitória, ES), com atuação em desenvolvimento full-stack e liderança no **LabES**.
+Estudante de Ciência da Computação na **UFES** (Vitória, ES), com atuação em desenvolvimento full-stack, Machine Learning e análise de dados.
 
-Atualmente no desenvolvimento de um sistema de gestão financeira para a **ONG AMAES**, usando **Spring Boot**, **Next.js**, **TypeScript** e **Docker** *(repositório institucional privado)*.
+> Atualmente, estou atuando no desenvolvimento de um sistema de gestão financeira para a **AMAES**, usando **Spring Boot**, **Next.js**, **TypeScript** e **Docker** *(repositório institucional privado)*.
 
 ## Stack
 
@@ -14,6 +14,6 @@ Atualmente no desenvolvimento de um sistema de gestão financeira para a **ONG A
 | **Sistemas & Mobile** | <img src="https://skillicons.dev/icons?i=c,cpp,swift&theme=dark" height="34" alt="C, C++, Swift" /> |
 | **DevOps & Ferramentas** | <img src="https://skillicons.dev/icons?i=docker,git,linux,bash&theme=dark" height="34" alt="Docker, Git, Linux, Bash" /> |
 
-## Contato
+---
 
-- [LinkedIn](https://www.linkedin.com/in/raonytog/)
+#### Contato: [LinkedIn](https://www.linkedin.com/in/raonytog/), raonytog@gmail.com

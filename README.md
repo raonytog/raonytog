@@ -1,25 +1,27 @@
 # Raony Togneri
 
-Estudante de Ciência da Computação na **UFES** (Vitória, ES), com foco em **Dados / Machine Learning** e **Desenvolvimento Backend**.
+Estudante de **Ciência da Computação na UFES** (8º período, Vitória/ES), com foco em **Dados**, e interesse também em **IA/ML** e **Desenvolvimento Backend**.
 
-Tenho experiência prática tanto na base clássica de Ciência da Computação (estruturas de dados em disco, algoritmos, redes TCP/TLS, compiladores e POO) quanto na entrega de pipelines de Machine Learning e sistemas web completos com banco de dados relacional, autenticação, testes automatizados e deploy.
+Uno base sólida de fundamentos (estruturas de dados em disco, algoritmos, redes TCP/TLS e engenharia de software) com experiência prática na construção de pipelines de análise/Machine Learning e sistemas web completos com banco relacional, segurança e testes automatizados.
 
 ---
 
-## Projetos em Destaque
+## Repositórios em Destaque (Pinned)
 
-### Dados & Machine Learning
-- **[`rent-price-prediction`](https://github.com/raonytog/rent-price-prediction)** — Pipeline completo de Machine Learning em Python (`XGBoost`, `scikit-learn`, `Pandas`, `Playwright`) para previsão de preços de aluguéis na Grande Vitória: scraping automatizado, limpeza, feature engineering, otimização de hiperparâmetros e inferência reprodutível via `Makefile`.
-- **Espectroscopia FTIR + ML/CNNs para Classificação de ITU** *(repositório de pesquisa privado)* — Pipeline de classificação de Infecção do Trato Urinário a partir de espectros FTIR de urina (espectro completo `650–4000 cm⁻¹`), com pré-processamento quimiométrico (`pybaselines`, `chemotools`), validação cruzada estratificada (`10-fold CV`), modelos clássicos (`scikit-learn`, `XGBoost`), redes neurais convolucionais 2D (`PyTorch`, `pyts`, `PyWavelets`) e ensemble.
-- **[`analise-de-dados-introcomp`](https://github.com/raonytog/analise-de-dados-introcomp)** — Scripts em Python para tratamento de planilhas CSV, consolidação histórica e geração de gráficos das edições de 2024, 2025 e 2026 do projeto de extensão Introcomp (sem planilhas reais por LGPD).
+1. **[`rent-price-prediction`](https://github.com/raonytog/rent-price-prediction)** *(Dados & ML)* — Pipeline completo em Python (`XGBoost`, `scikit-learn`, `Pandas`, `Playwright`) para previsão de preços de aluguéis na Grande Vitória: coleta via scraping, tratamento, tuning e inferência reprodutível.
+2. **[`analise-de-dados-introcomp`](https://github.com/raonytog/analise-de-dados-introcomp)** *(Dados)* — Limpeza, consolidação e visualização de dados de 3 edições (`2024–2026`) do projeto de extensão Introcomp (UFES), com higiene de histórico e conformidade com LGPD.
+3. **[`CNN-learning`](https://github.com/raonytog/CNN-learning)** *(IA / Deep Learning)* — Trilha progressiva em `PyTorch`: MLP, tensores, `autograd`, regressão, FNN, CNNs, checkpoints, *data augmentation*, validação e **ResNet**.
+4. **[`AI`](https://github.com/raonytog/AI)** *(IA / Otimização)* — Implementações em Python de busca e meta-heurísticas: `A*`, *Hill Climbing*, *Simulated Annealing*, Algoritmo Genético, Evolução Diferencial, PSO e ATOPSIS.
+5. **[`chat-server`](https://github.com/raonytog/chat-server)** *(Backend / Redes)* — Servidor de chat multi-sala em Python sobre sockets **TCP protegidos com TLS**, multi-threading e teste de estresse (`stress.py`).
+6. **[`btree-implementation`](https://github.com/raonytog/btree-implementation)** *(Backend / Bancos de Dados)* — Árvore B persistida em disco em C (`diskRead`/`diskWrite`), com verificação de memória via `valgrind`.
 
-### Backend, Sistemas & Fundamentos
+---
+
+## Projetos Recentes em Repositórios Privados
+
+- **Espectroscopia FTIR + ML/CNNs para Classificação de ITU** *(pesquisa acadêmica privada)* — Pipeline em `Python` (`10-fold CV` estratificado, espectro completo `650–4000 cm⁻¹`) comparando `XGBoost`/`scikit-learn` e CNNs 2D em `PyTorch`.
+- **Sistema de Controle de Estoque & Balancete — Boa Pizza** *(repositório privado)* — Aplicação PWA em produção com **React + TypeScript**, **Supabase** (PostgreSQL, Auth, Row Level Security e RPC SQL), Cloudflare Pages e testes **Vitest + Playwright**.
 - **Sistema de Gestão Financeira — AMAES** *(repositório institucional privado)* — Desenvolvimento em **Spring Boot**, **Next.js**, **TypeScript** e **Docker**.
-- **Controle de Estoque & Balancete de Custos — Boa Pizza** *(repositório privado)* — Aplicação PWA em produção construída com **React + TypeScript**, **Supabase** (PostgreSQL, Auth, Row Level Security e regras atômicas em funções RPC SQL), Cloudflare Pages e testes automatizados com **Vitest** e **Playwright**.
-- **[`chat-server`](https://github.com/raonytog/chat-server)** — Servidor de bate-papo multi-sala em **Python** sobre conexões **TCP protegidas por TLS**, com scripts de teste de estresse e automação via `Makefile`.
-- **[`btree-implementation`](https://github.com/raonytog/btree-implementation)** — Implementação de **Árvore B persistida em disco** em **C**, com leitura/escrita em arquivo binário e checagem de memória via `valgrind` (estrutura base para indexação em SGBDs como PostgreSQL e MySQL).
-- **[`sistema-eleitoral-java`](https://github.com/raonytog/sistema-eleitoral-java)** — Sistema de apuração e relatórios eleitorais em **Java 17** aplicando Orientação a Objetos, comparadores customizados (`Comparator`) e build via Apache Ant.
-- **[`lote-suprimento-tracker`](https://github.com/raonytog/lote-suprimento-tracker)** — dApp de rastreabilidade de lotes de suprimentos em **Solidity / Hardhat** (deploy na testnet Sepolia), utilizando padrão Factory, OpenZeppelin, máquina de estados, controle de acesso e testes automatizados.
 
 ---
 
@@ -31,7 +33,7 @@ Tenho experiência prática tanto na base clássica de Ciência da Computação 
 | **Backend & Banco de Dados** | Java, Spring Boot, Python, Node.js, PostgreSQL, Supabase (RLS/RPC), MySQL |
 | **Sistemas & Fundamentos** | C, C++, Linux, Bash, Redes (TCP/TLS), Estruturas de Dados em Disco |
 | **Frontend & Mobile** | TypeScript, React, Next.js, JavaScript, Kotlin, Swift |
-| **Ferramentas & Qualidade** | Git, Docker, Makefile, Vitest, Playwright, Hardhat |
+| **Qualidade & DevOps** | Git, Docker, Makefile, Valgrind, Vitest, Playwright |
 
 ---
 

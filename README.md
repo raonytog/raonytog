@@ -69,8 +69,5 @@
 ---
 
 ### Vamos conversar
-
-Se você busca um estagiário que **entende os fundamentos**, **questiona métricas antes de acreditar nelas** e **entrega software funcional com testes e documentação clara**, me chame por aqui:
-
 - **LinkedIn:** [linkedin.com/in/raonytog](https://www.linkedin.com/in/raonytog/)
 - **E-mail:** [raonytog@gmail.com](mailto:raonytog@gmail.com)

@@ -1,19 +1,41 @@
-# Raony
+# Raony Togneri
 
-Estudante de Ciência da Computação na **UFES** (Vitória, ES), com atuação em desenvolvimento full-stack, Machine Learning e análise de dados.
+Estudante de Ciência da Computação na **UFES** (Vitória, ES), com foco em **Dados / Machine Learning** e **Desenvolvimento Backend**.
 
-> Atualmente, estou atuando no desenvolvimento de um sistema de gestão financeira para a **AMAES**, usando **Spring Boot**, **Next.js**, **TypeScript** e **Docker** *(repositório institucional privado)*.
-
-## Stack
-
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js&theme=dark" height="34" alt="React, Next.js, TypeScript, JavaScript" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,py&theme=dark" height="34" alt="Java, Spring Boot, Node.js, Python" /> |
-| **Banco de Dados** | <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" height="34" alt="PostgreSQL, MySQL" /> |
-| **Sistemas & Mobile** | <img src="https://skillicons.dev/icons?i=c,cpp,swift&theme=dark" height="34" alt="C, C++, Swift" /> |
-| **DevOps & Ferramentas** | <img src="https://skillicons.dev/icons?i=docker,git,linux,bash&theme=dark" height="34" alt="Docker, Git, Linux, Bash" /> |
+Tenho experiência prática tanto na base clássica de Ciência da Computação (estruturas de dados em disco, algoritmos, redes TCP/TLS, compiladores e POO) quanto na entrega de pipelines de Machine Learning e sistemas web completos com banco de dados relacional, autenticação, testes automatizados e deploy.
 
 ---
 
-#### Contato: [LinkedIn](https://www.linkedin.com/in/raonytog/), raonytog@gmail.com
+## Projetos em Destaque
+
+### Dados & Machine Learning
+- **[`rent-price-prediction`](https://github.com/raonytog/rent-price-prediction)** — Pipeline completo de Machine Learning em Python (`XGBoost`, `scikit-learn`, `Pandas`, `Playwright`) para previsão de preços de aluguéis na Grande Vitória: scraping automatizado, limpeza, feature engineering, otimização de hiperparâmetros e inferência reprodutível via `Makefile`.
+- **Espectroscopia FTIR + ML/CNNs para Classificação de ITU** *(repositório de pesquisa privado)* — Pipeline de classificação de Infecção do Trato Urinário a partir de espectros FTIR de urina (espectro completo `650–4000 cm⁻¹`), com pré-processamento quimiométrico (`pybaselines`, `chemotools`), validação cruzada estratificada (`10-fold CV`), modelos clássicos (`scikit-learn`, `XGBoost`), redes neurais convolucionais 2D (`PyTorch`, `pyts`, `PyWavelets`) e ensemble.
+- **Análise de Dados — Introcomp (UFES)** *(repositório privado)* — Scripts em Python para tratamento de planilhas CSV, consolidação histórica e geração de gráficos das edições de 2024, 2025 e 2026 do projeto de extensão Introcomp.
+
+### Backend, Sistemas & Fundamentos
+- **Sistema de Gestão Financeira — AMAES** *(repositório institucional privado)* — Desenvolvimento em **Spring Boot**, **Next.js**, **TypeScript** e **Docker**.
+- **Controle de Estoque & Balancete de Custos — Boa Pizza** *(repositório privado)* — Aplicação PWA em produção construída com **React + TypeScript**, **Supabase** (PostgreSQL, Auth, Row Level Security e regras atômicas em funções RPC SQL), Cloudflare Pages e testes automatizados com **Vitest** e **Playwright**.
+- **[`chat-server`](https://github.com/raonytog/chat-server)** — Servidor de bate-papo multi-sala em **Python** sobre conexões **TCP protegidas por TLS**, com scripts de teste de estresse e automação via `Makefile`.
+- **[`btree-implementation`](https://github.com/raonytog/btree-implementation)** — Implementação de **Árvore B persistida em disco** em **C**, com leitura/escrita em arquivo binário e checagem de memória via `valgrind` (estrutura base para indexação em SGBDs como PostgreSQL e MySQL).
+- **[`sistema-eleitoral-java`](https://github.com/raonytog/sistema-eleitoral-java)** — Sistema de apuração e relatórios eleitorais em **Java 17** aplicando Orientação a Objetos, comparadores customizados (`Comparator`) e build via Apache Ant.
+- **[`lote-suprimento-tracker`](https://github.com/raonytog/lote-suprimento-tracker)** — dApp de rastreabilidade de lotes de suprimentos em **Solidity / Hardhat** (deploy na testnet Sepolia), utilizando padrão Factory, OpenZeppelin, máquina de estados, controle de acesso e testes automatizados.
+
+---
+
+## Stack Principal
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Dados & ML** | Python, Pandas, NumPy, SciPy, scikit-learn, XGBoost, PyTorch, Matplotlib, Seaborn |
+| **Backend & Banco de Dados** | Java, Spring Boot, Python, Node.js, PostgreSQL, Supabase (RLS/RPC), MySQL |
+| **Sistemas & Fundamentos** | C, C++, Linux, Bash, Redes (TCP/TLS), Estruturas de Dados em Disco |
+| **Frontend & Mobile** | TypeScript, React, Next.js, JavaScript, Kotlin, Swift |
+| **Ferramentas & Qualidade** | Git, Docker, Makefile, Vitest, Playwright, Hardhat |
+
+---
+
+## Contato
+
+- **LinkedIn:** [linkedin.com/in/raonytog](https://www.linkedin.com/in/raonytog/)
+- **E-mail:** [raonytog@gmail.com](mailto:raonytog@gmail.com)
